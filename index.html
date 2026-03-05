@@ -3,58 +3,111 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Instructivo Académico - UCN</title>
+    <title>Instructivo Docente - Ciencias del Mar UCN</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
     <style>
-        .header-ucn { background-color: #003a70; color: white; padding: 2rem 0; }
-        .card-custom { border-radius: 10px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); border: none; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+        .header-ucn { background-color: #003a70; color: white; padding: 3rem 0; border-bottom: 5px solid #f2a900; }
+        .section-title { color: #003a70; border-bottom: 2px solid #f2a900; padding-bottom: 10px; margin-top: 40px; margin-bottom: 20px; font-weight: bold; }
+        .table-custom th { background-color: #e9ecef; }
+        .card-custom { border-left: 4px solid #003a70; box-shadow: 0 2px 4px rgba(0,0,0,0.1); margin-bottom: 20px; }
     </style>
 </head>
 <body class="bg-light">
 
-    <header class="header-ucn text-center mb-5">
+    <header class="header-ucn text-center">
         <div class="container">
-            <h1>Facultad de Ciencias del Mar</h1>
-            <p class="lead">Secretaría Docente - Universidad Católica del Norte</p>
+            <h1 class="display-5 fw-bold">Instructivo y Buenas Prácticas Docentes</h1>
+            <p class="lead">Secretaría Docente - Facultad de Ciencias del Mar, UCN</p>
+            <p>Portal Único de Gestión para Carreras de Pregrado</p>
         </div>
     </header>
 
-    <main class="container">
-        <div class="row justify-content-center">
-            <div class="col-md-8">
-                
-                <div class="card card-custom mb-4">
-                    <div class="card-body p-4">
-                        <h2 class="card-title h4 text-primary">Horarios de clases primer semestre 2026</h2>
-                        <p class="card-text text-muted">Biología Marina</p>
-                        <hr>
-                        <p>Bienvenidos al portal de instrucciones. Aquí encontrarán el material didáctico, las directrices para sus evaluaciones sumativas y los enlaces necesarios para el desarrollo del semestre.</p>
-                    </div>
-                </div>
+    <main class="container my-5">
+        
+        <h2 class="section-title">📅 Calendario Académico Semestral</h2>
+        <div class="table-responsive mb-4">
+            <table class="table table-bordered table-custom text-center align-middle">
+                <thead>
+                    <tr>
+                        <th>Mes</th>
+                        <th>Hitos Importantes</th>
+                        <th>Semana de Evaluaciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Abril</strong></td>
+                        <td>Inicio de clases y entrega de syllabus</td>
+                        <td>-</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Mayo</strong></td>
+                        <td>Semana de Autocuidado (Sin clases)</td>
+                        <td>Primera Evaluación Parcial</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Junio</strong></td>
+                        <td>Último día de clases regulares</td>
+                        <td>Exámenes Finales</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
 
-                <div class="card card-custom mb-4">
-                    <div class="card-body p-4">
-                        <h3 class="h5 mb-3">Enlaces Importantes</h3>
-                        <p>Si necesitan subir su trabajo práctico o responder la evaluación, utilicen los siguientes enlaces oficiales:</p>
-                        
-                        <div class="d-grid gap-2">
-                            <a href="https://docs.google.com/forms/" target="_blank" class="btn btn-primary btn-lg">
-                                Ir a la Evaluación en Google Forms
-                            </a>
-                            <a href="#" class="btn btn-outline-secondary">
-                                Descargar Rúbrica de Evaluación
-                            </a>
-                        </div>
-                    </div>
-                </div>
+        <h2 class="section-title">📖 Metodología y Herramientas de Clase</h2>
+        <div class="card card-custom p-4">
+            <p>Para fomentar el análisis y pensamiento crítico en los estudiantes de la Facultad, se promueven las siguientes prácticas transversales:</p>
+            <ul>
+                <li>Lecturas previas de literatura especializada y metodologías activas (Flipped Class).</li>
+                <li>Uso de herramientas digitales (Google Forms, Excel, etc.) para el desarrollo de talleres prácticos.</li>
+                <li>Implementación de recursos generados con Inteligencia Artificial como material de apoyo complementario, velando por el uso ético.</li>
+                <li>Análisis de casos prácticos orientados a la realidad profesional de cada carrera.</li>
+            </ul>
+            <p><strong>Recuerde:</strong> El rol del docente es ser un facilitador del aprendizaje.</p>
+        </div>
 
-                <div class="text-center mt-5 mb-4 text-muted">
-                    <small>Desarrollado para la gestión académica automatizada.</small>
-                </div>
-
+        <h2 class="section-title">📝 Evaluaciones y Calificaciones</h2>
+        <div class="card card-custom p-4">
+            <p>Las evaluaciones de las asignaturas son presenciales. La exigencia académica para todas las evaluaciones es del <strong>60%</strong> para la obtención de la nota mínima de aprobación (4.0).</p>
+            <p>Las pautas e instrumentos de evaluación deben reportarse con antelación a la Coordinación:</p>
+            
+            <div class="d-grid gap-2 col-md-6 mt-3">
+                <a href="https://docs.google.com/forms/" target="_blank" class="btn btn-primary">
+                    🔗 Enviar Pauta de Evaluación (Docentes)
+                </a>
+                <a href="#" class="btn btn-outline-secondary">
+                    📄 Descargar Formato Oficial de Rúbricas
+                </a>
             </div>
         </div>
+
+        <h2 class="section-title">✅ Asistencia y Protocolo de Suspensión</h2>
+        <div class="row">
+            <div class="col-md-6">
+                <div class="card p-3 h-100">
+                    <h4 class="h5 text-primary">Registro de Asistencia</h4>
+                    <p>Se requiere un mínimo de asistencia para aprobar las asignaturas. El registro oficial se realiza clase a clase en el sistema institucional.</p>
+                    <a href="https://portal.ucn.cl/academy/" target="_blank" class="btn btn-success btn-sm mt-auto">Ir al Sistema Banner UCN</a>
+                </div>
+            </div>
+            <div class="col-md-6">
+                <div class="card p-3 h-100">
+                    <h4 class="h5 text-danger">Recuperación de Clases</h4>
+                    <p>Toda suspensión de clases debe ser informada a la Secretaría Docente y recuperada coordinando previamente el horario y sala.</p>
+                    <a href="https://docs.google.com/forms/" target="_blank" class="btn btn-outline-danger btn-sm mt-auto">Formulario de Recuperación</a>
+                </div>
+            </div>
+        </div>
+
     </main>
+
+    <footer class="bg-dark text-white text-center py-4 mt-5">
+        <div class="container">
+            <p class="mb-0">© 2026 Universidad Católica del Norte - Facultad de Ciencias del Mar.</p>
+            <small>Plataforma de gestión docente estática y de alta disponibilidad.</small>
+        </div>
+    </footer>
 
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
 </body>
